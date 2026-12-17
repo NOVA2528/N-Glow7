@@ -1,0 +1,4 @@
+# Runtime dependencies (Windows x64, Python 3.12)
+pywebview==6.2.1
+pythonnet==3.2.1
+clr_loader==0.3.1
